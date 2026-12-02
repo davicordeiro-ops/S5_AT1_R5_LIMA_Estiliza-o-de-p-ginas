@@ -1,0 +1,55 @@
+/* Estiliza o corpo inteiro da página */
+body {
+    background-color: #000000;
+    color: #f5f3f3;
+    font-family: Arial, sans-serif;
+}
+
+/* Estiliza o título principal */
+#cabecalho-principal h1 {
+    color: #f20404e7;
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Estiliza a página */
+.pagina-catalogo {
+background-color: #3260bbb5;
+    color: #000000;
+    font-family: Arial, sans-serif;
+}
+
+/* Estiliza o cabeçalho */
+#cabecalho-principal {
+background-color: #2676d1c8;
+    color: #000000;
+    font-family: Arial, sans-serif;
+}
+
+/* Estiliza a seção de listas */
+#secao-listas {
+background-color: #40acefcd;
+    color: #000000;
+    font-family: Arial, sans-serif;
+}
+
+/* Altera a cor das linhas pares */
+.tabela-produtos tr:nth-child(even) {
+    background-color: #33d7e0c2;
+}
+
+/* Altera a cor das linhas ímpares */
+.tabela-produtos tr:nth-child(odd) {
+    background-color: #37d4fccf;
+}
+
+/* Formata todas as células da tabela */
+#tabela-produtos th,
+.tabela-produtos td {
+    border: 5px solid #37b4bdcb;
+    padding: 7px;
+    text-align: center;
+}
+
